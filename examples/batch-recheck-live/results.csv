@@ -1,0 +1,2 @@
+tx_hash,classification,destination_status,bridge_events,matched_credit_logs,block,finalized_height,checked_at_utc,shellnet_checked,issue_code
+0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979,finalized_with_token_credit,destination_events_finalized,1,1,336938079,336978138,2026-12-11T23:32:22+00:00,no,

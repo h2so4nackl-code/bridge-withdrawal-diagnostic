@@ -1,0 +1,4 @@
+tx_hash,classification,destination_status,bridge_events,matched_credit_logs,block,finalized_height,checked_at_utc,shellnet_checked,issue_code
+0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979,inconclusive,inconclusive,0,0,,,2026-12-11T23:31:58+00:00,no,connection_unavailable
+0x877f652f87af7510da0e852215e2bc29b3af205a2871b7490de6355372e575d2,finalized_with_token_credit,destination_events_finalized,1,1,336920537,336978138,2026-12-11T23:32:04+00:00,no,
+0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff,receipt_not_observed,receipt_not_observed,0,0,,,2026-12-11T23:32:07+00:00,no,

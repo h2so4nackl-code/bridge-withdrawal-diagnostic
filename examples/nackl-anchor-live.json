@@ -1,0 +1,48 @@
+{
+  "expected_anchor_layer": 2,
+  "expected_anchor_root": "19265439561473265622971734744929210534956395113167663706983551287455868651552",
+  "independent_offline_zk_verification": false,
+  "independent_shellnet_consensus_verification": false,
+  "payout": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+  "providers": {
+    "arbitrum": {
+      "anchor": {
+        "block": 336931270,
+        "block_hash": "0x5c987245bcb207821b9133e0df25251885856e51cbfc3d5297336fa5b9597c3c",
+        "index": 1,
+        "layer": 2,
+        "root": "19265439561473265622971734744929210534956395113167663706983551287455868651552",
+        "source_height": 2048000,
+        "tx": "0x7fdc31062fa6a5364f84338b84109c01456020c0f767fbc94dfaa38c639d9da6"
+      },
+      "later_appends_before_payout": [],
+      "status": "anchor_registered_before_payout",
+      "within_128_slot_window_inferred_from_logs": true
+    },
+    "publicnode": {
+      "anchor": {
+        "block": 336931270,
+        "block_hash": "0x5c987245bcb207821b9133e0df25251885856e51cbfc3d5297336fa5b9597c3c",
+        "index": 1,
+        "layer": 2,
+        "root": "19265439561473265622971734744929210534956395113167663706983551287455868651552",
+        "source_height": 2048000,
+        "tx": "0x7fdc31062fa6a5364f84338b84109c01456020c0f767fbc94dfaa38c639d9da6"
+      },
+      "later_appends_before_payout": [],
+      "status": "anchor_registered_before_payout",
+      "within_128_slot_window_inferred_from_logs": true
+    }
+  },
+  "searched_sepolia_blocks": [
+    336925000,
+    336938079
+  ],
+  "shellnet_anchor": {
+    "matches_destination_anchor": true,
+    "root_little_endian": "20086a75484f462f855791af5f6a626bb6dfdc22346381759c72cf2b35da972a",
+    "source_anchor_block": "29c82cdccb68149ba0b8607d23f9a46eb3f9814c4d573617ffe4f86cddae1c8d",
+    "source_height": 2048000
+  },
+  "status": "anchor_matches_on_both_networks"
+}

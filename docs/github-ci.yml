@@ -1,0 +1,58 @@
+name: Bridge diagnostic tests
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tests and offline replay
+        working-directory: diagnostic
+        run: |
+          python -m unittest discover -s tests -v
+          python bridge.py bundle verify examples/nackl-compact-evidence.json
+          python bridge.py timeline examples/nackl-timeline.json
+          python bridge.py inclusion examples/nackl-compact-evidence.json examples/nackl-sepolia-inclusion.json
+          python bridge.py audit replay examples/audit-nackl.json
+          python bridge.py audit replay examples/audit-usdc.json
+          python bridge.py corroborate replay examples/corroborate-nackl.json
+          python bridge.py corroborate replay examples/corroborate-usdc.json
+      - name: HTML report controls
+        if: runner.os == 'Linux'
+        working-directory: diagnostic
+        run: node tests/check_report_controls.js
+
+  beta-install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned beta dependencies and verify bundled proof
+        working-directory: diagnostic
+        run: |
+          python -m pip install -r requirements-zk.txt
+          python bridge.py doctor --self-test
+          python -m unittest discover -s tests -v

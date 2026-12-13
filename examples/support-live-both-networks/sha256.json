@@ -1,0 +1,8 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "evidence.json": "88494d8ee70d1c03579dfd56e5d0027514e764688a15cf6f22c01397f15e4bbb",
+    "support.md": "b68e03530b1d4e24593911a4e305dffe02efc54f81dd416b427b0b0c2ee3f50f"
+  },
+  "version": "1.2.0"
+}

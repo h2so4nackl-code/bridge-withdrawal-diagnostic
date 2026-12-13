@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;sha256-aHpzLOMiAAwxRyQPB50E/3tiZ/cEKyNkOwXrpgw/jYg=&#x27;; style-src &#x27;sha256-IoD+S4XzoHEprG/tV2oH4HU4AclGSF2ZuSEwIkuIy9Y=&#x27;; img-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>Bridge withdrawal desk</title><style>
+:root{color-scheme:light;--ink:#172a2c;--muted:#516365;--line:#c9dbd9;--teal:#086253;--bg:#edf6f3}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 system-ui,sans-serif}
+main{width:min(100%,68rem);margin:auto;padding:clamp(1rem,4vw,3rem)}
+.hero{border-bottom:1px solid var(--line);padding-bottom:1.6rem;margin-bottom:1.25rem}
+.kicker{font-size:.77rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--teal)}
+h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.04;letter-spacing:-.06em;margin:.4rem 0 .65rem}
+p{margin:.5rem 0}.muted{color:var(--muted)}.scope{font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem;margin:1.25rem 0}
+.tile,details,.filters{background:#fff;border:1px solid var(--line);border-radius:.7rem}.tile{padding:.75rem}
+.tile b{display:block;font-size:1.55rem;font-variant-numeric:tabular-nums}
+.filters{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.1rem 0;padding:.85rem}.filters label{flex:1 1 11rem;font-weight:650}
+input,select{width:100%;margin-top:.25rem;padding:.54rem .64rem;border:1px solid #6c8180;border-radius:.35rem;background:#fff;color:var(--ink);font:inherit}
+:focus-visible{outline:3px solid #1666a2;outline-offset:3px}[hidden]{display:none!important}
+details{margin:.6rem 0;overflow:hidden}summary{cursor:pointer;padding:.85rem 1rem}
+summary code{display:block;margin-top:.32rem;color:var(--muted)}
+code{overflow-wrap:anywhere;word-break:normal;font-size:.88em}
+.detail{padding:.8rem 1rem;border-top:1px solid var(--line)}
+.status{font-weight:750}.confirmed .status{color:#08634b}.review .status{color:#8b4410}.pending .status{color:#1e5793}
+a{color:#075b85}.info{margin:.8rem 0 0;padding:.7rem 0}article{border-top:1px solid var(--line);padding:.55rem 0}
+@media print{body{background:#fff}.filters{display:none!important}details{break-inside:avoid}}
+</style></head>
+<body><main><header class="hero"><p class="kicker">Acki Nacki Bridge / Support evidence</p>
+<h1>Bridge withdrawal desk</h1><p class="muted">Arbitrum Sepolia · Testnet only · Bridge v0.10.0</p>
+<p class="scope">Destination only. Shellnet source was not checked.</p>
+<p class="muted">Saved results · no live requests.</p></header>
+<section class="tiles" aria-label="Batch totals"><div class="tile"><b>1</b>Credited</div><div class="tile"><b>0</b>Waiting for finality</div><div class="tile"><b>1</b>Needs review</div><div class="tile"><b>1</b>Not observed</div><div class="tile"><b>0</b>Other result</div></section>
+<div id="controls" class="filters" hidden><label>Show status<select id="filter"><option value="all">All transactions</option><option value="confirmed">Credited</option><option value="pending">Waiting for finality</option><option value="review">Needs review</option><option value="missing">Not observed</option><option value="other">Other result</option></select></label>
+<label>Find by hash<input id="query" type="search" maxlength="66" placeholder="Enter all or part of a hash"></label></div>
+<p id="count" aria-live="polite">3 transactions shown</p>
+<p id="empty" hidden>No transactions match these filters.</p>
+<details class="review" data-status="review" data-hash="0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979">
+<summary><span class="status">RPC or evidence inconclusive</span><code>0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979</code></summary>
+<div class="detail"><p>Checked: 2026-12-11T23:31:58+00:00</p>
+<p>Issue: <code>connection_unavailable</code></p>
+<p><a rel="noreferrer noopener" href="https://sepolia.arbiscan.io/tx/0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979">Open on Arbiscan</a></p>
+</div></details>
+<details class="confirmed" data-status="confirmed" data-hash="0x877f652f87af7510da0e852215e2bc29b3af205a2871b7490de6355372e575d2">
+<summary><span class="status">Finalized · token credit observed</span><code>0x877f652f87af7510da0e852215e2bc29b3af205a2871b7490de6355372e575d2</code></summary>
+<div class="detail"><p>Checked: 2026-12-11T23:32:04+00:00</p>
+<p>Receipt block: 336920537 · Finalized height: 336978138</p>
+<article><b>USDC · 500 base units</b>
+<p>Recipient: <code>0xb7338e271d12d756b930c7acc8b0b2344f08ea13</code></p>
+<p>Bridge event: 1 · Token credit: observed_in_receipt</p>
+<p>Token transfer log: 0</p>
+</article>
+<p><a rel="noreferrer noopener" href="https://sepolia.arbiscan.io/tx/0x877f652f87af7510da0e852215e2bc29b3af205a2871b7490de6355372e575d2">Open on Arbiscan</a></p>
+</div></details>
+<details class="missing" data-status="missing" data-hash="0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff">
+<summary><span class="status">Receipt not observed</span><code>0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff</code></summary>
+<div class="detail"><p>Checked: 2026-12-11T23:32:07+00:00</p>
+<p><a rel="noreferrer noopener" href="https://sepolia.arbiscan.io/tx/0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff">Open on Arbiscan</a></p>
+</div></details>
+<p class="info muted">A missing receipt is not a failed withdrawal. This report does not verify the origin on Shellnet or the recipient's current balance.</p>
+</main><script>
+(() => {
+  const filter = document.querySelector('#filter');
+  const query = document.querySelector('#query');
+  const rows = [...document.querySelectorAll('details[data-status]')];
+  const count = document.querySelector('#count');
+  document.querySelector('#controls').hidden = false;
+  function refresh() {
+    const term = query.value.trim().toLowerCase();
+    let shown = 0;
+    for (const row of rows) {
+      row.hidden = !(filter.value === 'all' || filter.value === row.dataset.status)
+        || !row.dataset.hash.includes(term);
+      if (!row.hidden) shown++;
+    }
+    count.textContent = shown + ' of ' + rows.length + ' transactions shown';
+    document.querySelector('#empty').hidden = shown !== 0;
+  }
+  filter.addEventListener('change', refresh);
+  query.addEventListener('input', refresh);
+  refresh();
+})();
+</script></body></html>

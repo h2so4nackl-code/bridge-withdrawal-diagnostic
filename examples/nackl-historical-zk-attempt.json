@@ -1,0 +1,16 @@
+{
+  "destination_block_hash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+  "independent_offline_zk_verification": false,
+  "independent_shellnet_consensus_verification": false,
+  "observations": {
+    "arbitrum": {
+      "inconclusive": "verification RPC refused request"
+    },
+    "publicnode": {
+      "inconclusive": "curl request unavailable"
+    }
+  },
+  "status": "historical_verification_inconclusive",
+  "transaction": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+  "transaction_submitted": false
+}

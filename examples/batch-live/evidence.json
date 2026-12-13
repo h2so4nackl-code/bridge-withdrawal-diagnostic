@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "finalized_with_token_credit": 1,
+    "inconclusive": 1,
+    "receipt_not_observed": 1
+  },
+  "duplicate_inputs_skipped": 1,
+  "finished_at_utc": "2026-12-11T23:32:07+00:00",
+  "fixture_mode": false,
+  "result": "partial",
+  "rows": [
+    {
+      "checked_at_utc": "2026-12-11T23:31:58+00:00",
+      "classification": "inconclusive",
+      "destination_tx": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+      "issue_code": "connection_unavailable",
+      "status": "inconclusive"
+    },
+    {
+      "checked_at_utc": "2026-12-11T23:32:04+00:00",
+      "classification": "finalized_with_token_credit",
+      "destination_tx": "0x877f652f87af7510da0e852215e2bc29b3af205a2871b7490de6355372e575d2",
+      "payouts": [
+        {
+          "amount_raw": "500",
+          "block_hash": "0x2acb7e1596fb7176145686e8eb7e47a6f1d17673df7f141c7ab86a2c0e2d6cd2",
+          "height": 336920537,
+          "log_index": 1,
+          "nullifier_observed_on_destination": "0x126c92402209009b83173861f8710c01e3d6b514fe8c8c93a2dc3a832086d4d1",
+          "recipient": "0xb7338e271d12d756b930c7acc8b0b2344f08ea13",
+          "submitter": "0x0063a28b1155765f1eed9795734a0ac85f8ac570",
+          "token_credit": {
+            "asset": "USDC",
+            "expected_kind": "bridge_custody",
+            "expected_sender": "0xbd444f65e30a85bcd13cc4f6331efe3bd242cd55",
+            "status": "observed_in_receipt",
+            "token_contract": "0x75faf114eafb1bdbe2f0316df893fd58ce46aa4d",
+            "transfer": {
+              "amount_raw": "500",
+              "log_index": 0,
+              "recipient": "0xb7338e271d12d756b930c7acc8b0b2344f08ea13",
+              "sender": "0xbd444f65e30a85bcd13cc4f6331efe3bd242cd55"
+            }
+          },
+          "token_id": 3,
+          "tx": "0x877f652f87af7510da0e852215e2bc29b3af205a2871b7490de6355372e575d2"
+        }
+      ],
+      "receipt_block": {
+        "canonical": true,
+        "finalized": true,
+        "finalized_block_hash_at_check": "0xe90e9f605f8821d50d8d5b718fdaee63355e24327cbd3b324cedda912130d6a6",
+        "finalized_height_at_check": 336978138,
+        "hash": "0x2acb7e1596fb7176145686e8eb7e47a6f1d17673df7f141c7ab86a2c0e2d6cd2",
+        "height": 336920537
+      },
+      "status": "destination_events_finalized"
+    },
+    {
+      "checked_at_utc": "2026-12-11T23:32:07+00:00",
+      "classification": "receipt_not_observed",
+      "destination_tx": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "status": "receipt_not_observed"
+    }
+  ],
+  "scope": "Arbitrum Sepolia Bridge v0.10.0, destination only",
+  "shellnet_checked": false,
+  "started_at_utc": "2026-12-11T23:31:46+00:00"
+}

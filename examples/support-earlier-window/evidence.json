@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-11T20:10:39+00:00",
+  "checked_range": [
+    336927569,
+    336932803
+  ],
+  "destination_evidence": "rpc",
+  "expected_payout_fields": {
+    "amount_raw": "10000000",
+    "recipient": "0xc042b3a06645177276002057bc98cdc461b0cff0",
+    "token_id": 1
+  },
+  "independent_source_to_destination_proof": false,
+  "scope": "testnet read-only",
+  "shellnet_evidence": "snapshot",
+  "shellnet_stage": "withdrawal_candidate_observed",
+  "source": {
+    "block_hash": "a60d3fef94aa9de24bff9367372018e8dd9d390e917a2b0c0be8aff4f9c7ff11",
+    "boc_sha256": "18ad1afb8cfa290bcc4cd46aedf0386f105e7ad38e685427e584bc79feadf450",
+    "bridge_forward_message": "7982fa58e0c107a6b83cbb4ad536d01265fd4f25ff92d84f96e75c1bae1e438e",
+    "bridge_tx": "60468d1e1b12c441a4a0128e19d80d5b1205c064900a9998d02ea6f2862c1804",
+    "source_tx": "3c7514b73110af1e6b7af758978c7d1cfc71f9b0c19de927cc76428d0a26485b",
+    "withdrawal_message": "08f2dc99e0d7f3bc6ee19851a8d48513a0262320f09b9689761bd6054d439a76"
+  },
+  "source_fields_origin": "externally_decoded_not_validated_by_tool",
+  "status": "matching_payout_not_observed_in_range"
+}

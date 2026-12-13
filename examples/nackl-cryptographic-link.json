@@ -1,0 +1,13 @@
+{
+  "destination_transaction": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+  "event_position": 0,
+  "full_proof_verified_independently": false,
+  "matches_reported_event_tree_root": true,
+  "recomputed_event_tree_root": "6f7e1caec33d7a39ce0c8ff96ff65d0c9342dc2740bd68aecb651939ff6b6a2a",
+  "recomputed_nullifier": "0x02a62115ff267b10e7ae7331a7ac313e51d5b457b19cad7efd9a649bffeccaac",
+  "rpc_authenticity_verified": false,
+  "scope": "testnet case only; not a consensus or ZK proof verifier",
+  "source_block": "a60d3fef94aa9de24bff9367372018e8dd9d390e917a2b0c0be8aff4f9c7ff11",
+  "source_message": "08f2dc99e0d7f3bc6ee19851a8d48513a0262320f09b9689761bd6054d439a76",
+  "status": "source_derived_nullifier_matches_finalized_destination"
+}

@@ -1,0 +1,59 @@
+{
+  "bridge_tx": "60468d1e1b12c441a4a0128e19d80d5b1205c064900a9998d02ea6f2862c1804",
+  "event": "08f2dc99e0d7f3bc6ee19851a8d48513a0262320f09b9689761bd6054d439a76",
+  "expected": {
+    "amount_raw": "10000000",
+    "recipient": "0xc042b3a06645177276002057bc98cdc461b0cff0",
+    "token_id": 1
+  },
+  "forward": "7982fa58e0c107a6b83cbb4ad536d01265fd4f25ff92d84f96e75c1bae1e438e",
+  "observed": {
+    "08f2dc99e0d7f3bc6ee19851a8d48513a0262320f09b9689761bd6054d439a76": {
+      "block_id": "a60d3fef94aa9de24bff9367372018e8dd9d390e917a2b0c0be8aff4f9c7ff11",
+      "boc": "te6ccgEBBAEA3QABn+AA0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAmoAAAAAAECYRWscQg1gAQKYcogE/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABm7uAAAAAAAAAAAAAAAAAJiWgAAAAAG9RE9l4wqFvNE8xPYzHv470kLNVQMCAEOAE1qvoJpDJCS6Eu2ZKFfAlCvTYp8Tdnx2uccB/xG0os0QACjAQrOgZkUXcnYAIFe8mM3EYbDP8A==",
+      "dst": ":000000000000000000000000000000000000000000000000000000000000026a",
+      "id": "08f2dc99e0d7f3bc6ee19851a8d48513a0262320f09b9689761bd6054d439a76",
+      "src_transaction": {
+        "block_id": "a60d3fef94aa9de24bff9367372018e8dd9d390e917a2b0c0be8aff4f9c7ff11",
+        "id": "60468d1e1b12c441a4a0128e19d80d5b1205c064900a9998d02ea6f2862c1804"
+      }
+    },
+    "3c7514b73110af1e6b7af758978c7d1cfc71f9b0c19de927cc76428d0a26485b": {
+      "aborted": false,
+      "id": "3c7514b73110af1e6b7af758978c7d1cfc71f9b0c19de927cc76428d0a26485b",
+      "out_messages": [
+        {
+          "dst": "0:1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+          "id": "7982fa58e0c107a6b83cbb4ad536d01265fd4f25ff92d84f96e75c1bae1e438e"
+        },
+        {
+          "dst": ":000000000000000000000000000000000000000000000000000000000000044c",
+          "id": "6660ccfa83b4c566183b37092cc9178885753a23b263f6e7ce731df9b21d8bd6"
+        },
+        {
+          "dst": "",
+          "id": "7af067d4f06fb3d941ed8aee4c34e43984d5df5e57a275787320641aa26a7f1a"
+        }
+      ]
+    },
+    "60468d1e1b12c441a4a0128e19d80d5b1205c064900a9998d02ea6f2862c1804": {
+      "aborted": false,
+      "id": "60468d1e1b12c441a4a0128e19d80d5b1205c064900a9998d02ea6f2862c1804",
+      "out_messages": [
+        {
+          "dst": ":000000000000000000000000000000000000000000000000000000000000026a",
+          "id": "08f2dc99e0d7f3bc6ee19851a8d48513a0262320f09b9689761bd6054d439a76"
+        }
+      ]
+    },
+    "7982fa58e0c107a6b83cbb4ad536d01265fd4f25ff92d84f96e75c1bae1e438e": {
+      "dst": "0:1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+      "dst_transaction": {
+        "id": "60468d1e1b12c441a4a0128e19d80d5b1205c064900a9998d02ea6f2862c1804"
+      },
+      "id": "7982fa58e0c107a6b83cbb4ad536d01265fd4f25ff92d84f96e75c1bae1e438e"
+    }
+  },
+  "provenance": "Four Shellnet GraphQL rows belonging to the one 0.01 NACKL test withdrawal sent 2026-12-11. No EVM payout data is included.",
+  "source_tx": "3c7514b73110af1e6b7af758978c7d1cfc71f9b0c19de927cc76428d0a26485b"
+}

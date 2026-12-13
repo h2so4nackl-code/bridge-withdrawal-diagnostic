@@ -1,0 +1,66 @@
+[
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_chainId",
+    "params": []
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "method": "eth_getBlockByNumber",
+    "params": [
+      "0x1415445f",
+      false
+    ]
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "eth_getProof",
+    "params": [
+      "0xbd444f65e30a85bcd13cc4f6331efe3bd242cd55",
+      [],
+      "0x1415445f"
+    ]
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 4,
+    "method": "eth_getProof",
+    "params": [
+      "0x6b970144718aa48ed4d84a8c1a722ef5d8eb4fce",
+      [],
+      "0x1415445f"
+    ]
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 5,
+    "method": "eth_getProof",
+    "params": [
+      "0xd0b28734a2063eda3e793d571dfeb60096a7edb2",
+      [],
+      "0x1415445f"
+    ]
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 6,
+    "method": "eth_getProof",
+    "params": [
+      "0xad99400492258e2344c8d17f0065165452300ed4",
+      [],
+      "0x1415445f"
+    ]
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 7,
+    "method": "eth_getCode",
+    "params": [
+      "0xbd444f65e30a85bcd13cc4f6331efe3bd242cd55",
+      "0x1415445f"
+    ]
+  }
+]

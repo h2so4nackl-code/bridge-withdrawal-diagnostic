@@ -1,0 +1,12 @@
+{
+  "amount_raw": "10000000",
+  "block_hash": "a60d3fef94aa9de24bff9367372018e8dd9d390e917a2b0c0be8aff4f9c7ff11",
+  "boc_sha256": "18ad1afb8cfa290bcc4cd46aedf0386f105e7ad38e685427e584bc79feadf450",
+  "bridge_tx": "60468d1e1b12c441a4a0128e19d80d5b1205c064900a9998d02ea6f2862c1804",
+  "chain_id": 421614,
+  "dst_bridge": "0xbd444f65e30a85bcd13cc4f6331efe3bd242cd55",
+  "recipient": "0xc042b3a06645177276002057bc98cdc461b0cff0",
+  "source_tx": "3c7514b73110af1e6b7af758978c7d1cfc71f9b0c19de927cc76428d0a26485b",
+  "token_id": 1,
+  "withdrawal_message": "08f2dc99e0d7f3bc6ee19851a8d48513a0262320f09b9689761bd6054d439a76"
+}

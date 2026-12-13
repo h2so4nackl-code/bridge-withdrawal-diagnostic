@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "finalized_with_token_credit": 1
+  },
+  "duplicate_inputs_skipped": 0,
+  "finished_at_utc": "2026-12-11T23:32:22+00:00",
+  "fixture_mode": false,
+  "result": "completed",
+  "rows": [
+    {
+      "checked_at_utc": "2026-12-11T23:32:22+00:00",
+      "classification": "finalized_with_token_credit",
+      "destination_tx": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+      "payouts": [
+        {
+          "amount_raw": "10000000",
+          "block_hash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+          "height": 336938079,
+          "log_index": 1,
+          "nullifier_observed_on_destination": "0x02a62115ff267b10e7ae7331a7ac313e51d5b457b19cad7efd9a649bffeccaac",
+          "recipient": "0xc042b3a06645177276002057bc98cdc461b0cff0",
+          "submitter": "0x0063a28b1155765f1eed9795734a0ac85f8ac570",
+          "token_credit": {
+            "asset": "NACKL",
+            "expected_kind": "mint",
+            "expected_sender": "0x0000000000000000000000000000000000000000",
+            "status": "observed_in_receipt",
+            "token_contract": "0x7d99f653f7fbe63d685ab4dfdc935efa2da8a318",
+            "transfer": {
+              "amount_raw": "10000000",
+              "log_index": 0,
+              "recipient": "0xc042b3a06645177276002057bc98cdc461b0cff0",
+              "sender": "0x0000000000000000000000000000000000000000"
+            }
+          },
+          "token_id": 1,
+          "tx": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979"
+        }
+      ],
+      "receipt_block": {
+        "canonical": true,
+        "finalized": true,
+        "finalized_block_hash_at_check": "0xe90e9f605f8821d50d8d5b718fdaee63355e24327cbd3b324cedda912130d6a6",
+        "finalized_height_at_check": 336978138,
+        "hash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+        "height": 336938079
+      },
+      "status": "destination_events_finalized"
+    }
+  ],
+  "scope": "Arbitrum Sepolia Bridge v0.10.0, destination only",
+  "shellnet_checked": false,
+  "started_at_utc": "2026-12-11T23:32:14+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "bridge-mainnet-candidate-v1",
+  "source_network": "acki-nacki-mainnet",
+  "destination_chain_id": 9876543,
+  "deployment_height": 100,
+  "deployment_source": "https://github.com/gosh-sh/bridge/releases/tag/synthetic-example-not-a-real-release",
+  "contracts": {
+    "bridge": {
+      "address": "0x0000000000000000000000000000000000000001",
+      "runtime_code_keccak256": "0x0000000000000000000000000000000000000000000000000000000000000008"
+    },
+    "withdrawal_verifier": {
+      "address": "0x0000000000000000000000000000000000000002",
+      "runtime_code_keccak256": "0x0000000000000000000000000000000000000000000000000000000000000009"
+    },
+    "nackl": {
+      "address": "0x0000000000000000000000000000000000000003",
+      "runtime_code_keccak256": "0x000000000000000000000000000000000000000000000000000000000000000a"
+    },
+    "usdc": {
+      "address": "0x0000000000000000000000000000000000000004",
+      "runtime_code_keccak256": "0x000000000000000000000000000000000000000000000000000000000000000b"
+    }
+  }
+}

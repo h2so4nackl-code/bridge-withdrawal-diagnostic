@@ -1,0 +1,6 @@
+# Two known withdrawals and one deliberately unmatched test hash.
+0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979
+0x877f652f87af7510da0e852215e2bc29b3af205a2871b7490de6355372e575d2
+0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+# Duplicate, with case changed and without 0x.
+F37F5D3B59C97F82C91B636465D860208633240178A063858062DA7D14834979

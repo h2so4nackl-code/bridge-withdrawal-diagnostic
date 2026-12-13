@@ -1,0 +1,120 @@
+{
+  "diagnosis": {
+    "payouts": [
+      {
+        "amount_raw": "10000000",
+        "block_hash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+        "height": 336938079,
+        "log_index": 1,
+        "nullifier_observed_on_destination": "0x02a62115ff267b10e7ae7331a7ac313e51d5b457b19cad7efd9a649bffeccaac",
+        "recipient": "0xc042b3a06645177276002057bc98cdc461b0cff0",
+        "submitter": "0x0063a28b1155765f1eed9795734a0ac85f8ac570",
+        "token_credit": {
+          "asset": "NACKL",
+          "expected_kind": "mint",
+          "expected_sender": "0x0000000000000000000000000000000000000000",
+          "status": "observed_in_receipt",
+          "token_contract": "0x7d99f653f7fbe63d685ab4dfdc935efa2da8a318",
+          "transfer": {
+            "amount_raw": "10000000",
+            "log_index": 0,
+            "recipient": "0xc042b3a06645177276002057bc98cdc461b0cff0",
+            "sender": "0x0000000000000000000000000000000000000000"
+          }
+        },
+        "token_id": 1,
+        "tx": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979"
+      }
+    ],
+    "receipt_block": {
+      "canonical": true,
+      "finalized": true,
+      "finalized_block_hash_at_check": "0x7e5b804cbee2257cdbbdd1f9507ed8e1dfda192b1cccbb32d3c7ac5720160769",
+      "finalized_height_at_check": 336979446,
+      "hash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+      "height": 336938079
+    },
+    "status": "destination_events_finalized"
+  },
+  "observed_at_utc": "2026-12-11T23:48:40+00:00",
+  "rpc_observations": [
+    {
+      "method": "eth_chainId",
+      "params": [],
+      "result": "0x66eee"
+    },
+    {
+      "method": "eth_getTransactionReceipt",
+      "params": [
+        "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979"
+      ],
+      "result": {
+        "blockHash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+        "blockNumber": "0x1415445f",
+        "logs": [
+          {
+            "address": "0x7d99f653f7fbe63d685ab4dfdc935efa2da8a318",
+            "blockHash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+            "blockNumber": "0x1415445f",
+            "blockTimestamp": "0x6b1c4cd9",
+            "data": "0x0000000000000000000000000000000000000000000000000000000000989680",
+            "logIndex": "0x0",
+            "removed": false,
+            "topics": [
+              "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+              "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "0x000000000000000000000000c042b3a06645177276002057bc98cdc461b0cff0"
+            ],
+            "transactionHash": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+            "transactionIndex": "0x1"
+          },
+          {
+            "address": "0xbd444f65e30a85bcd13cc4f6331efe3bd242cd55",
+            "blockHash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+            "blockNumber": "0x1415445f",
+            "blockTimestamp": "0x6b1c4cd9",
+            "data": "0x00000000000000000000000000000000000000000000000000000000009896800000000000000000000000000063a28b1155765f1eed9795734a0ac85f8ac570",
+            "logIndex": "0x1",
+            "removed": false,
+            "topics": [
+              "0x88738ab1295650557339cebd9882c9db35ae232be3a8fcb180054213fe0dad92",
+              "0x02a62115ff267b10e7ae7331a7ac313e51d5b457b19cad7efd9a649bffeccaac",
+              "0x000000000000000000000000c042b3a06645177276002057bc98cdc461b0cff0",
+              "0x0000000000000000000000000000000000000000000000000000000000000001"
+            ],
+            "transactionHash": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+            "transactionIndex": "0x1"
+          }
+        ],
+        "status": "0x1",
+        "transactionHash": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979"
+      }
+    },
+    {
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x1415445f",
+        false
+      ],
+      "result": {
+        "hash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+        "number": "0x1415445f"
+      }
+    },
+    {
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "finalized",
+        false
+      ],
+      "result": {
+        "hash": "0x7e5b804cbee2257cdbbdd1f9507ed8e1dfda192b1cccbb32d3c7ac5720160769",
+        "number": "0x1415e5f6"
+      }
+    }
+  ],
+  "schema": "bridge-destination-evidence-v1",
+  "scope": "Arbitrum Sepolia Bridge v0.10.0, destination only",
+  "source_checked": false,
+  "tx": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979"
+}

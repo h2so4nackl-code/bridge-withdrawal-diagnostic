@@ -1,0 +1,24 @@
+{
+  "destination_block_hash": "0x03981ef37128c9ca5a10c45b195e5cd0c97684d15e48294a85eb4ad3f61d9d7e",
+  "embedded_public_inputs_match_call": true,
+  "historical_verifier_checked": false,
+  "independent_offline_zk_verification": false,
+  "proof_sha256": "71302f52ff5dba402a2934fbec01f397fdceac14f8de8b23e926806fea82cfa3",
+  "public_inputs": {
+    "account": "11806252235961651298089590628336806290921645495320214372650577192963691649562",
+    "amount": "10000000",
+    "anchor_layer": "2",
+    "chain_id": "421614",
+    "dapp": "0",
+    "destination_bridge": "1080522622900102811059847437341817165369368038741",
+    "final_root": "19265439561473265622971734744929210534956395113167663706983551287455868651552",
+    "nullifier": "1198150660578533102496414935041090361696728422974519430626358342793017739948",
+    "recipient_hi": "907924793277612706395648",
+    "recipient_lo": "152734184024360304562160",
+    "sender": "3304063760029689174814360880534800304886819286135174482086219040374904444312",
+    "token_id": "1"
+  },
+  "status": "public_inputs_match_source_reconstruction",
+  "transaction": "0xf37f5d3b59c97f82c91b636465d860208633240178a063858062da7d14834979",
+  "transaction_submitted": false
+}
