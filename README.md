@@ -4,15 +4,28 @@ Read-only support tool for Acki Nacki Bridge v0.10.0, Shellnet to Arbitrum
 Sepolia (chain ID 421614). Wallets, keys and signing are not required.
 The CLI requires Python 3.10+. ZK replay requires the dependencies pinned in
 `requirements-zk.txt`; live lookups require internet access. This is a
-**testnet beta**. Version 1.21.0 adds offline Mainnet preflight; the live
+**v3.0.0 testnet beta**. The offline Mainnet preflight remains available; the live
 Mainnet route is disabled. See the [demonstration report](examples/batch-recheck-live/summary.md).
 
 ## Start here: testnet beta
+
+After installing the pinned offline ZK dependencies, run the bundled public
+USDC example without a wallet, RPC, or new transaction:
+
+    python3 bridge.py review demo --output withdrawal-demo.html
 
 See [installation and first run](START-HERE.md) for Windows and Linux.
 Use `doctor --self-test` to validate the setup offline and
 `diagnose-zk … --summary` for a shorter human-readable result.
 The default JSON output is unchanged.
+
+## Portable offline review in v2.0
+
+The new `review` command packages the evidence and recomputes the checks
+again on another machine. It separates destination ZK and ERC-20 credit
+evidence, historical verifier wiring at the exact payout block (when
+supplied), and optional Shellnet origin observations. Missing optional
+evidence is labelled rather than inferred. See [the review workflow](docs/offline-review.md).
 
 ## Diagnose a payout using just its Sepolia hash (v1.19.0)
 

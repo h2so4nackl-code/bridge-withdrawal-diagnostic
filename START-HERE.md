@@ -1,4 +1,10 @@
-# Bridge Withdrawal Diagnostic v1.21.0 testnet beta
+# Bridge Withdrawal Diagnostic v3.0.0 testnet beta
+
+After installing the pinned ZK dependencies below, replay an existing public
+USDC payout offline and save a report:
+
+    python3 bridge.py review demo --output withdrawal-demo.html
+
 
 This version is read-only and supports the pinned Acki Nacki Bridge v0.10.0
 deployment on Arbitrum Sepolia. It does not use a wallet or send transactions.
@@ -41,6 +47,8 @@ RPCs report; it is not an independent consensus proof. This mode does not
 independently authenticate the historical state of the verifier contracts
 or reconstruct the Shellnet origin. For the latter, use the bundled NACKL
 timeline. See docs/hash-diagnostic.md and docs/historical-state-import.md.
+
+[Package an existing payout for independent offline review](docs/offline-review.md).
 
 ## Mainnet preparation (1.21.0)
 
