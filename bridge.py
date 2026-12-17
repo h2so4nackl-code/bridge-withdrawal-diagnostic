@@ -4,7 +4,7 @@ import argparse
 import importlib
 import sys
 
-VERSION = "3.0.0"
+VERSION = "5.0.0"
 COMMANDS = {"review":"bridge_review", "mainnet-preflight":"bridge_mainnet", "source":"bridge_diagnose", "destination":"bridge_destination", "batch":"bridge_batch",
             "audit":"bridge_audit", "origin":"bridge_origin", "verify-link":"bridge_link", "verify-zk":"bridge_zk", "anchor":"bridge_anchor", "history":"bridge_history", "bundle":"bridge_bundle", "inclusion":"bridge_evm_inclusion", "timeline":"bridge_timeline", "prove-zk":"bridge_zk_offline", "prove-destination-zk":"bridge_destination_zk", "diagnose-zk":"bridge_diagnose_zk", "doctor":"bridge_doctor", "verify-state":"bridge_zk_state", "capture-state":"bridge_state_capture", "capture-live-state":"bridge_state_live", "import-state":"bridge_state_import", "case":"bridge_casebook", "corroborate":"bridge_corroborate", "report":"bridge_report", "support":"bridge_support"}
 

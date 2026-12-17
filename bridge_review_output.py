@@ -13,7 +13,7 @@ def render(result):
     state = result["historical_verifier_state"]
     origin = result["shellnet_origin"]
     return "\n".join((
-        "Bridge Withdrawal Review v3.0.0 [Arbitrum Sepolia testnet]",
+        "Bridge Withdrawal Review v5.0.0 [Arbitrum Sepolia testnet]",
         f"Package SHA-256: {result['canonical_package_sha256']}",
         f"Payout: {payout['tx']} at block {payout['height']} ({payout['block_hash']})",
         f"Recipient: {payout['recipient']}",

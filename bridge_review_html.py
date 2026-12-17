@@ -22,7 +22,7 @@ def render(result):
             scope.get("state", "—"), scope.get("origin", "—"), "; ".join(details) or "—",
         )) + "</tr>")
     required = ", ".join(result.get("required_optional_scopes", [])) or "none"
-    title = "Bridge Withdrawal Review v3.0.0"
+    title = "Bridge Withdrawal Review v5.0.0"
     return "\n".join((
         "<!doctype html>", '<html lang="en"><head><meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',

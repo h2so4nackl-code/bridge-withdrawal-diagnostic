@@ -83,3 +83,21 @@ and Shellnet origin observations in separate columns, without raw
 evidence or local paths. It includes public payout identifiers; share it
 only if you are comfortable disclosing those identifiers. Existing JSON
 and text commands remain unchanged except for release version labels.
+
+## Operator triage (v5.0)
+
+    python3 bridge.py review triage usdc-review.json second-review.json --output operator-queue.json
+
+The queue replays these saved packages offline and groups follow-up by
+reason: missing or unreadable local files, invalid packages, historical
+state, and Shellnet origin. It uses 1-based input order, omitting package
+paths, raw evidence, and payout IDs. Exact repeats reference their first
+item and do not duplicate work. It writes deterministic JSON and never
+overwrites an existing output.
+
+Triage defaults to requiring both historical and origin scopes. Use
+`--destination-only` for destination review or repeat `--require` with
+selected scopes. Exit 0 means no follow-up for that scope, 3 means missing
+scope with no invalid replay, and 2 means invalid input/output. A queue
+item is not a failed transfer; a clear item is not independent cross-chain
+or consensus proof. Triage does not fetch evidence or submit transactions.

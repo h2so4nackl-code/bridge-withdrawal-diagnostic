@@ -4,10 +4,12 @@ Read-only support tool for Acki Nacki Bridge v0.10.0, Shellnet to Arbitrum
 Sepolia (chain ID 421614). Wallets, keys and signing are not required.
 The CLI requires Python 3.10+. ZK replay requires the dependencies pinned in
 `requirements-zk.txt`; live lookups require internet access. This is a
-**v3.0.0 testnet beta**. The offline Mainnet preflight remains available; the live
+**v5.0.0 testnet beta**. The offline Mainnet preflight remains available; the live
 Mainnet route is disabled. See the [demonstration report](examples/batch-recheck-live/summary.md).
 
 ## Start here: testnet beta
+
+For saved review packages, v5 adds a [path-free operator queue](docs/offline-review.md#operator-triage-v50) that groups local repair steps and missing evidence separately.
 
 After installing the pinned offline ZK dependencies, run the bundled public
 USDC example without a wallet, RPC, or new transaction:

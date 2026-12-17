@@ -1,4 +1,4 @@
-# Bridge Withdrawal Diagnostic v3.0.0 testnet beta
+# Bridge Withdrawal Diagnostic v5.0.0 testnet beta
 
 After installing the pinned ZK dependencies below, replay an existing public
 USDC payout offline and save a report:

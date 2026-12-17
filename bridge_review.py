@@ -100,6 +100,10 @@ def replay(package, expected_block=None, expected_package=None):
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "triage":
+        from bridge_review_triage import main as triage_main
+        sys.argv.pop(1)
+        return triage_main()
     if len(sys.argv) > 1 and sys.argv[1] == "demo":
         from bridge_review_demo import main as demo_main
         sys.argv.pop(1)
@@ -111,7 +115,7 @@ def main():
     if len(sys.argv) > 1 and sys.argv[1] in {"report", "compare"}:
         from bridge_review_output import main as output_main
         return output_main()
-    parser = argparse.ArgumentParser(description=__doc__, epilog="Also available: report, compare, batch, and demo (use each with --help).")
+    parser = argparse.ArgumentParser(description=__doc__, epilog="Also available: report, compare, batch, demo, and triage (use each with --help).")
     subs = parser.add_subparsers(dest="action", required=True)
     pack = subs.add_parser("pack", help="replay evidence and write a new package")
     pack.add_argument("destination", type=Path)
